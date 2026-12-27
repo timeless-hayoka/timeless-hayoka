@@ -5,6 +5,10 @@
 *Human Vision. Machine Intelligence. A Future We Build Together.*
 
 
+<p align="center">
+  <img src="docs/assets/phi-drift-mark.jpeg" alt="PHI//DRIFT carbon-fiber and orange company emblem" width="220" />
+</p>
+
 **Independent ethical hacker · Web3 security research · Evidence-driven vulnerability validation**
 
 I build tools that turn security hypotheses into reproducible evidence. My focus is authorized smart-contract research, adversarial testing, AI-assisted analysis, and engineering workflows that distinguish a promising signal from a demonstrated finding.
